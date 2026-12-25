@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 19:23:19",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25 19:12:19",
+  "date": "2026-12-25",
   "market_breadth": {
     "sp500_pct_above_ma50": "N/A",
     "nasdaq_pct_above_ma50": "N/A",
@@ -38,16 +38,16 @@
       "indicators": {
         "MA_10": 133.16500015258788,
         "MA_20": 137.5423225402832,
-        "MA_21_EMA": 141.2513452435324,
+        "MA_21_EMA": 141.25134524203767,
         "MA_50": 167.01652267456055,
-        "MA_100": 194.87544395446778,
-        "RSI": 47.44176741927334,
+        "MA_100": 194.87544364929198,
+        "RSI": 47.44176742460256,
         "Williams_R": -14.812109572246637,
-        "MACD": -7.5915488548809265,
-        "MACD_Signal": -11.066388162912062,
-        "BB_Upper": 159.42812483124808,
-        "BB_Lower": 115.65652024931833,
-        "Volume_Ratio": 0.43737619647753956
+        "MACD": -7.591548849542647,
+        "MACD_Signal": -11.066388155081418,
+        "BB_Upper": 159.42812483124877,
+        "BB_Lower": 115.65652024931764,
+        "Volume_Ratio": 0.4438357685130224
       },
       "father_rules": {
         "below_ma10": false,
@@ -57,7 +57,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.43737619647753956,
+        "volume_ratio": 0.4438357685130224,
         "intraday_momentum_up": true,
         "price_change_pct": 0.7243834174746722
       },
@@ -80,16 +80,16 @@
       "indicators": {
         "MA_10": 342.02000122070314,
         "MA_20": 347.8213592529297,
-        "MA_21_EMA": 350.60009602986275,
+        "MA_21_EMA": 350.6000960267563,
         "MA_50": 375.0675750732422,
-        "MA_100": 403.6890225219727,
-        "RSI": 47.41973802315981,
+        "MA_100": 403.6890222167969,
+        "RSI": 47.41973803561714,
         "Williams_R": -32.78800281741525,
-        "MACD": -7.309529458203201,
-        "MACD_Signal": -10.998000584347281,
-        "BB_Upper": 381.8842269216819,
-        "BB_Lower": 313.75849158417753,
-        "Volume_Ratio": 0.3041879045750948
+        "MACD": -7.309529446525914,
+        "MACD_Signal": -10.998000567225013,
+        "BB_Upper": 381.88422692167296,
+        "BB_Lower": 313.75849158418646,
+        "Volume_Ratio": 0.3127935682607651
       },
       "father_rules": {
         "below_ma10": false,
@@ -99,7 +99,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.3041879045750948,
+        "volume_ratio": 0.3127935682607651,
         "intraday_momentum_up": false,
         "price_change_pct": -0.4973619327130363
       },
@@ -123,16 +123,16 @@
       "indicators": {
         "MA_10": 182.36700134277345,
         "MA_20": 185.09650115966798,
-        "MA_21_EMA": 186.08525196822492,
+        "MA_21_EMA": 186.08525196054987,
         "MA_50": 195.159697265625,
-        "MA_100": 226.54266479492188,
-        "RSI": 48.69883062898461,
+        "MA_100": 226.54266357421875,
+        "RSI": 48.698830637317435,
         "Williams_R": -40.557932887513424,
-        "MACD": -2.890815015391155,
-        "MACD_Signal": -4.83499449835003,
-        "BB_Upper": 207.3737197776614,
-        "BB_Lower": 162.81928254167457,
-        "Volume_Ratio": 0.25818472929041425
+        "MACD": -2.8908149905626317,
+        "MACD_Signal": -4.8349944619607905,
+        "BB_Upper": 207.3737197776557,
+        "BB_Lower": 162.81928254168025,
+        "Volume_Ratio": 0.2637267700814007
       },
       "father_rules": {
         "below_ma10": false,
@@ -142,7 +142,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.25818472929041425,
+        "volume_ratio": 0.2637267700814007,
         "intraday_momentum_up": false,
         "price_change_pct": -0.759479146212938
       },
@@ -175,7 +175,7 @@
         "MACD_Signal": -10.769419236297098,
         "BB_Upper": 122.4230455179304,
         "BB_Lower": 76.83295271205006,
-        "Volume_Ratio": 0.3134659979658336
+        "Volume_Ratio": 0.31796077217033913
       },
       "father_rules": {
         "below_ma10": true,
@@ -185,7 +185,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.3134659979658336,
+        "volume_ratio": 0.31796077217033913,
         "intraday_momentum_up": false,
         "price_change_pct": -2.9281332100652646
       },
@@ -219,7 +219,7 @@
         "MACD_Signal": -6.42635083751662,
         "BB_Upper": 242.424386507015,
         "BB_Lower": 169.1056122722819,
-        "Volume_Ratio": 0.307883349170091
+        "Volume_Ratio": 0.3113682423577255
       },
       "father_rules": {
         "below_ma10": true,
@@ -229,7 +229,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.307883349170091,
+        "volume_ratio": 0.3113682423577255,
         "intraday_momentum_up": false,
         "price_change_pct": -2.3210822949529586
       },
@@ -263,7 +263,7 @@
         "MACD_Signal": 10.917788271154114,
         "BB_Upper": 416.1812595142243,
         "BB_Lower": 284.60077173577577,
-        "Volume_Ratio": 0.2871668903062534
+        "Volume_Ratio": 0.2887509697899156
       },
       "father_rules": {
         "below_ma10": false,
@@ -273,7 +273,7 @@
         "ma_alignment_bullish": true,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.2871668903062534,
+        "volume_ratio": 0.2887509697899156,
         "intraday_momentum_up": false,
         "price_change_pct": -0.31777531166453654
       },
@@ -305,7 +305,7 @@
         "MACD_Signal": 2.3353941325277408,
         "BB_Upper": 592.0513045558403,
         "BB_Lower": 554.1656876316597,
-        "Volume_Ratio": 0.23642448689462464
+        "Volume_Ratio": 0.24060427802862075
       },
       "father_rules": {
         "below_ma10": false,
@@ -315,7 +315,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.23642448689462464,
+        "volume_ratio": 0.24060427802862075,
         "intraday_momentum_up": true,
         "price_change_pct": 0.41338594785957916
       },
@@ -345,7 +345,7 @@
         "MACD_Signal": -5.3553984374916315,
         "BB_Upper": 350.35581810759584,
         "BB_Lower": 324.8861801834198,
-        "Volume_Ratio": 0.34024890671763136
+        "Volume_Ratio": 0.34780824711948505
       },
       "father_rules": {
         "below_ma10": true,
@@ -355,7 +355,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.34024890671763136,
+        "volume_ratio": 0.34780824711948505,
         "intraday_momentum_up": false,
         "price_change_pct": 0.34107177300397584
       },
@@ -390,7 +390,7 @@
         "MACD_Signal": -2.3963550802377065,
         "BB_Upper": 361.9776169850302,
         "BB_Lower": 324.85438679914955,
-        "Volume_Ratio": 0.2985020469299626
+        "Volume_Ratio": 0.2995234112482451
       },
       "father_rules": {
         "below_ma10": false,
@@ -400,7 +400,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.2985020469299626,
+        "volume_ratio": 0.2995234112482451,
         "intraday_momentum_up": true,
         "price_change_pct": 0.946184861505639
       },
@@ -425,12 +425,12 @@
         "MA_50": 257.6981985473633,
         "MA_100": 257.78859909057616,
         "RSI": 63.694847880866966,
-        "Williams_R": -4.563609655431816,
+        "Williams_R": -4.627211228515032,
         "MACD": 3.681787330021052,
         "MACD_Signal": 1.3642511959019952,
         "BB_Upper": 275.2053719863525,
         "BB_Lower": 244.17262026218268,
-        "Volume_Ratio": 0.34620295860364947
+        "Volume_Ratio": 0.3476690078792397
       },
       "father_rules": {
         "below_ma10": false,
@@ -440,7 +440,7 @@
         "ma_alignment_bullish": true,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.34620295860364947,
+        "volume_ratio": 0.3476690078792397,
         "intraday_momentum_up": false,
         "price_change_pct": 0.3549997274817196
       },
@@ -472,7 +472,7 @@
         "MACD_Signal": -4.265678644757522,
         "BB_Upper": 304.211491966811,
         "BB_Lower": 261.102472876939,
-        "Volume_Ratio": 0.38517240130445307
+        "Volume_Ratio": 0.3872355588710826
       },
       "father_rules": {
         "below_ma10": false,
@@ -482,7 +482,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.38517240130445307,
+        "volume_ratio": 0.3872355588710826,
         "intraday_momentum_up": true,
         "price_change_pct": 1.2058565657023568
       },
@@ -512,7 +512,7 @@
         "MACD_Signal": 16.419546233721206,
         "BB_Upper": 747.970720425788,
         "BB_Lower": 595.6512705410088,
-        "Volume_Ratio": 0.38043265174107577
+        "Volume_Ratio": 0.3821294468734622
       },
       "father_rules": {
         "below_ma10": false,
@@ -522,7 +522,7 @@
         "ma_alignment_bullish": true,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.38043265174107577,
+        "volume_ratio": 0.3821294468734622,
         "intraday_momentum_up": true,
         "price_change_pct": 0.9134294066060589
       },
@@ -555,7 +555,7 @@
         "MACD_Signal": -1.2397968551425447,
         "BB_Upper": 437.36419193307,
         "BB_Lower": 333.63380611380495,
-        "Volume_Ratio": 0.4047694336797376
+        "Volume_Ratio": 0.4075724388055728
       },
       "father_rules": {
         "below_ma10": false,
@@ -565,7 +565,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.4047694336797376,
+        "volume_ratio": 0.4075724388055728,
         "intraday_momentum_up": false,
         "price_change_pct": -0.12689711535996961
       },
@@ -595,7 +595,7 @@
         "MACD_Signal": -15.788296115513218,
         "BB_Upper": 496.8584102217888,
         "BB_Lower": 416.40459637000805,
-        "Volume_Ratio": 0.2665660508271103
+        "Volume_Ratio": 0.2680390003719382
       },
       "father_rules": {
         "below_ma10": false,
@@ -605,7 +605,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.2665660508271103,
+        "volume_ratio": 0.2680390003719382,
         "intraday_momentum_up": true,
         "price_change_pct": 1.3950182627360475
       },
@@ -637,7 +637,7 @@
         "MACD_Signal": -1.3910383462313314,
         "BB_Upper": 69.30467604234461,
         "BB_Lower": 62.34252435133216,
-        "Volume_Ratio": 0.5022095830254028
+        "Volume_Ratio": 0.5143785145331816
       },
       "father_rules": {
         "below_ma10": false,
@@ -647,7 +647,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.5022095830254028,
+        "volume_ratio": 0.5143785145331816,
         "intraday_momentum_up": true,
         "price_change_pct": -0.0738484854017063
       },
@@ -679,7 +679,7 @@
         "MACD_Signal": -1.172570964837439,
         "BB_Upper": 23.5395071054789,
         "BB_Lower": 16.99649238335167,
-        "Volume_Ratio": 0.49339092277543006
+        "Volume_Ratio": 0.5054891123354581
       },
       "father_rules": {
         "below_ma10": false,
@@ -689,7 +689,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.49339092277543006,
+        "volume_ratio": 0.5054891123354581,
         "intraday_momentum_up": true,
         "price_change_pct": 1.1718739086063357
       },
@@ -712,16 +712,16 @@
       "indicators": {
         "MA_10": 120.11700057983398,
         "MA_20": 123.16724472045898,
-        "MA_21_EMA": 122.30275929169723,
+        "MA_21_EMA": 122.30275929202392,
         "MA_50": 123.80842834472656,
-        "MA_100": 122.73247009277344,
-        "RSI": 52.19173506516729,
+        "MA_100": 122.73247024536133,
+        "RSI": 52.19173507316004,
         "Williams_R": -41.35881269762369,
-        "MACD": -1.0109820232764974,
-        "MACD_Signal": -1.033212254934037,
-        "BB_Upper": 130.77176108445835,
-        "BB_Lower": 115.56272835645962,
-        "Volume_Ratio": 0.21798442919118052
+        "MACD": -1.0109820241684702,
+        "MACD_Signal": -1.033212256240624,
+        "BB_Upper": 130.77176108445823,
+        "BB_Lower": 115.56272835645971,
+        "Volume_Ratio": 0.24390243902439024
       },
       "father_rules": {
         "below_ma10": false,
@@ -731,7 +731,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.21798442919118052,
+        "volume_ratio": 0.24390243902439024,
         "intraday_momentum_up": true,
         "price_change_pct": 0.5707272234273031
       },
@@ -763,7 +763,7 @@
         "MACD_Signal": -0.45739407297268625,
         "BB_Upper": 97.75923578998218,
         "BB_Lower": 85.9467639658772,
-        "Volume_Ratio": 0.6026788819311444
+        "Volume_Ratio": 0.9857226568466539
       },
       "father_rules": {
         "below_ma10": false,
@@ -773,7 +773,7 @@
         "ma_alignment_bullish": false,
         "abnormal_volume_up": false,
         "abnormal_volume_down": false,
-        "volume_ratio": 0.6026788819311444,
+        "volume_ratio": 0.9857226568466539,
         "intraday_momentum_up": true,
         "price_change_pct": 0.5067945131867813
       },
